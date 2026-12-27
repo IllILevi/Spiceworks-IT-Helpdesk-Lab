@@ -20,6 +20,6 @@ Since Spiceworks doesn't have a native escalation function, I created a ticket r
 so when someone puts in a ticket like the one below:
 <img width="752" height="856" alt="making_Ticket" src="https://github.com/user-attachments/assets/8f70e289-4984-4478-8920-6ef544236287" />
 
-We can see it becomes automatially assigned to Joe Smith
+We can see it becomes automatically assigned to Joe Smith
 <img width="1827" height="192" alt="automatic_assign_toJsmith" src="https://github.com/user-attachments/assets/6fa85286-0706-4ebd-9f80-b5950c6fbe46" />
 
