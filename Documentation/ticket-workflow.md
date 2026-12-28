@@ -12,14 +12,5 @@ Upon opening one of the tickets we can see the description for more details on t
 
 # Escalation Workflow
 
-Since Spiceworks doesn't have a native escalation function, I created a ticket rule that anytime the word "database" is mentioned in the description or summary of the ticket, it automatically escalates it to Joe Smith, our imaginary database administrator.
-<img width="1917" height="962" alt="ticket_rule" src="https://github.com/user-attachments/assets/c0378f5b-e44c-4081-ac51-4e201c8e56cc" />
 
-
-
-so when someone puts in a ticket like the one below:
-<img width="752" height="856" alt="making_Ticket" src="https://github.com/user-attachments/assets/8f70e289-4984-4478-8920-6ef544236287" />
-
-We can see it becomes automatically assigned to Joe Smith
-<img width="1827" height="192" alt="automatic_assign_toJsmith" src="https://github.com/user-attachments/assets/6fa85286-0706-4ebd-9f80-b5950c6fbe46" />
 
