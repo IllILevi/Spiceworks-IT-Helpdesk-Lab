@@ -3,17 +3,17 @@
 This is the main dashboard where it lists all the current tickets that are open. In this example, all three tickets have been assigned to the imaginary IT support technician, Levi Jackson. 
 <img width="1000" height="500" alt="Screenshot 2026-12-23 113415" src="https://github.com/user-attachments/assets/7a3b0e08-66b5-49a8-8b96-92f9ebce1a8f" />
 
-Upon opening one of the tickets we can see the description for more details on the issue the user is having, however sometimes the description isn't as detailed as we would like it to be, so often times it can be a good idea to reach out to the user for more clarification. Back to our example, we can see that after troubleshooting, the IT support technician believes they have identified and solved the issue and follows up with the user to confirm if that is the case. After confirmation by the user, Levi Jackson makes an internal note to the team, documenting the solution and closes the ticket. 
+Opening a ticket provides additional information about the user's reported issue. When the initial description lacks sufficient detail, the assigned technician can contact the user to gather additional information before beginning troubleshooting. After troubleshooting, the IT support technician believes they have identified and solved the issue and follows up with the user to confirm if that is the case. After confirmation by the user, Levi Jackson makes an internal note to the team, documenting the solution and closes the ticket. 
 <img width="1917" height="967" alt="spiceworks_ticket_resolution" src="https://github.com/user-attachments/assets/64dfdcbb-94b6-4102-b5dc-f054fa245488" />
 
 
 
 
-
 # Escalation Workflow
-In this scenario, Levi, our IT support technician, is assigned a ticket stating that an employee can't access the companies financial database. After some troubleshooting, seen in the internal notes, They determine that it would be best to escalate this to John Smith, the database admin to resolve this issue.
+Not every support request can be resolved by a Tier 1 Technician. Some incidents require specialized technical knowledge or administrative permissions.
+In this scenario, Levi, our IT support technician, is assigned a ticket stating that an employee can't access the companies financial database. After some troubleshooting, seen in the internal notes, Levi determines that further investigation requires database administrative privileges outside the scope of Tier 1 support. Levi then escalates the ticket to John Smith, the database admin by reassigning the ticket.
 <img width="1917" height="915" alt="InternalNoteEscalation" src="https://github.com/user-attachments/assets/aac5f824-9e30-4ac3-b95d-b53188290f25" />
-In the screenshot below, we can see that Levi Smith makes the internal note, stating their decision to escalate this to the database admin and changes the assignee to John Smith. Once the issue is resolved, Levi Jackson makes final internal note stating that the issue has been resolved, what the reason for the issue was, confirms that the user has access to the database now, and closes the ticket.
+In the screenshot below, we can see that Levi Jackson makes the internal note, stating their decision to escalate this to the database admin and changes the assignee to John Smith. Once the issue is resolved, Levi Jackson makes final internal note stating that the issue has been resolved, what the reason for the issue was, confirms that the user has access to the database now, and closes the ticket.
 <img width="1907" height="916" alt="escalationIntoResolve" src="https://github.com/user-attachments/assets/555c88f0-5b9c-4a67-9b6c-375059901801" />
 
 
