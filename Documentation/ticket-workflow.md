@@ -11,6 +11,21 @@ Upon opening one of the tickets we can see the description for more details on t
 
 
 # Escalation Workflow
+In this scenario, Levi, our IT support technician, is assigned a ticket stating that an employee can't access the companies financial database. After some troubleshooting, seen in the internal notes, They determine that it would be best to escalate this to John Smith, the database admin to resolve this issue.
+<img width="1917" height="915" alt="InternalNoteEscalation" src="https://github.com/user-attachments/assets/aac5f824-9e30-4ac3-b95d-b53188290f25" />
+In the screenshot below, we can see that Levi Smith makes the internal note, stating their decision to escalate this to the database admin and changes the assignee to John Smith. Once the issue is resolved, Levi Jackson makes final internal note stating that the issue has been resolved, what the reason for the issue was, confirms that the user has access to the database now, and closes the ticket.
+<img width="1907" height="916" alt="escalationIntoResolve" src="https://github.com/user-attachments/assets/555c88f0-5b9c-4a67-9b6c-375059901801" />
+
+
+# Ticket Rules
+In Spiceworks, we can create ticket rules to expedite the resolution of certain tickets. In this scenario, we set up a ticket rule that any ticket a user submits that has the category set to network we assign that ticket to our network administrator Alex Morgan.
+<img width="1917" height="917" alt="IssueRouting" src="https://github.com/user-attachments/assets/69d25e3f-01e0-4880-bdff-71421aedafa9" />
+
+So when a user submits a ticket like the one below:
+<img width="742" height="852" alt="networkTicket" src="https://github.com/user-attachments/assets/46eeba6c-b6ed-4ab7-b436-2eb2c814d1be" />
+
+It's becomes automatically assigned to Alex Morgan, our network admin.
+<img width="1832" height="171" alt="TicketRUleASSIgned" src="https://github.com/user-attachments/assets/94132116-4119-4410-89cc-50c0eb87f143" />
 
 
 
